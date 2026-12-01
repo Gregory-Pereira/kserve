@@ -2877,7 +2877,7 @@ spec:
         valueFrom:
           fieldRef:
             fieldPath: status.podIP
-      image: ghcr.io/llm-d/llm-d-cuda:v0.9.0
+      image: docker.io/vllm/vllm-openai:v0.26.0
       imagePullPolicy: IfNotPresent
       lifecycle:
         preStop:
@@ -3286,7 +3286,7 @@ spec:
         valueFrom:
           fieldRef:
             fieldPath: status.podIP
-      image: ghcr.io/llm-d/llm-d-cuda:v0.9.0
+      image: docker.io/vllm/vllm-openai:v0.26.0
       imagePullPolicy: IfNotPresent
       lifecycle:
         preStop:
@@ -3672,7 +3672,7 @@ spec:
             fieldPath: status.podIP
       - name: VLLM_RANDOMIZE_DP_DUMMY_INPUTS
         value: "1"
-      image: ghcr.io/llm-d/llm-d-cuda:v0.9.0
+      image: docker.io/vllm/vllm-openai:v0.26.0
       imagePullPolicy: IfNotPresent
       lifecycle:
         preStop:
@@ -4912,7 +4912,7 @@ spec:
           valueFrom:
             fieldRef:
               fieldPath: status.podIP
-        image: ghcr.io/llm-d/llm-d-cuda:v0.9.0
+        image: docker.io/vllm/vllm-openai:v0.26.0
         imagePullPolicy: IfNotPresent
         lifecycle:
           preStop:
@@ -5239,7 +5239,7 @@ spec:
           valueFrom:
             fieldRef:
               fieldPath: status.podIP
-        image: ghcr.io/llm-d/llm-d-cuda:v0.9.0
+        image: docker.io/vllm/vllm-openai:v0.26.0
         imagePullPolicy: IfNotPresent
         lifecycle:
           preStop:
@@ -5556,7 +5556,7 @@ spec:
           valueFrom:
             fieldRef:
               fieldPath: status.podIP
-        image: ghcr.io/llm-d/llm-d-cuda:v0.9.0
+        image: docker.io/vllm/vllm-openai:v0.26.0
         imagePullPolicy: IfNotPresent
         lifecycle:
           preStop:
@@ -7220,7 +7220,7 @@ spec:
         value: INFO
       - name: HF_HUB_CACHE
         value: /models
-      image: ghcr.io/llm-d/llm-d-cuda:v0.9.0
+      image: docker.io/vllm/vllm-openai:v0.26.0
       imagePullPolicy: IfNotPresent
       lifecycle:
         preStop:
@@ -7668,7 +7668,7 @@ spec:
         value: INFO
       - name: HF_HUB_CACHE
         value: /models
-      image: ghcr.io/llm-d/llm-d-cuda:v0.9.0
+      image: docker.io/vllm/vllm-openai:v0.26.0
       imagePullPolicy: IfNotPresent
       lifecycle:
         preStop:
@@ -7958,7 +7958,7 @@ spec:
         value: INFO
       - name: HF_HUB_CACHE
         value: /models
-      image: ghcr.io/llm-d/llm-d-cuda:v0.9.0
+      image: docker.io/vllm/vllm-openai:v0.26.0
       imagePullPolicy: IfNotPresent
       lifecycle:
         preStop:
